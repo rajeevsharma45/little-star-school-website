@@ -35,7 +35,7 @@ export default function Header() {
       {/* Top Bar */}
       
 {/* Top Contact Bar */}
-<div className="bg-[#493a35] text-white text-xs">
+<div className="hidden md:block bg-[#493a35] text-white text-xs">
   <div className="max-w-7xl mx-auto px-5 py-2 flex flex-wrap items-center justify-between gap-3">
 
     <div className="flex flex-wrap items-center gap-5">
