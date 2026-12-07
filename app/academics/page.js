@@ -175,7 +175,7 @@ export default function AcademicsPage() {
 
             <div className="relative aspect-[5/4] overflow-hidden rounded-[2rem] bg-[#E8DDC9]">
               <Image
-                src="/images/academics/academic-hero.jpg"
+                src="/images/academics/academic-hero.png"
                 alt="Students learning at Little Star Public School"
                 fill
                 priority
@@ -485,7 +485,7 @@ export default function AcademicsPage() {
 
           <div className="relative overflow-hidden rounded-[2rem]">
             <Image
-              src="/images/academics/learning-beyond-classroom.jpg"
+              src="/images/academics/learning-beyond-classroom.png"
               alt="Students participating in school activities"
               width={1000}
               height={750}
