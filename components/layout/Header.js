@@ -58,7 +58,7 @@ export default function Header() {
             d="M3 6l9 7 9-7M5 5h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"
           />
         </svg>
-        <span>lsps.jsg@gmail.com</span>
+        <span>support@littlestarpublicschool.com</span>
       </a>
 
       {/* Phone */}
@@ -79,7 +79,7 @@ export default function Header() {
             d="M3 5a2 2 0 0 1 2-2h3l2 5-2 2a15 15 0 0 0 6 6l2-2 5 2v3a2 2 0 0 1-2 2C10 21 3 14 3 5Z"
           />
         </svg>
-        <span>+91 8763220914</span>
+        <span>06645-317315</span>
       </a>
 
     </div>

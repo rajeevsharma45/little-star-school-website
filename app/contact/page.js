@@ -7,9 +7,9 @@ import Header from "../../components/layout/Header";
 const schoolAddress =
   "Main Branch, Power House Road, Sarbahal, Jharsuguda, Odisha 768201";
 
-const phoneNumber = "+918763220914";
-const displayPhone = "+91 8763220914";
-const emailAddress = "lsps.jsg@gmail.com";
+const phoneNumber = "06645317315";
+const displayPhone = "06645-317315";
+const emailAddress = "support@littlestarpublicschool.com";
 
 const mapQuery = encodeURIComponent(
   "Little Star Public School, Power House Road, Sarbahal, Jharsuguda, Odisha 768201"

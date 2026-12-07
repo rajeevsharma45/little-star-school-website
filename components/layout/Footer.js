@@ -93,14 +93,14 @@ export default function Footer() {
               href="tel:+918763220914"
               className="block transition hover:text-white"
             >
-              Phone: +91 8763220914
+              Phone: 06645-317315, +91 9937227644
             </a>
 
             <a
               href="mailto:lsps.jsg@gmail.com"
               className="block break-all transition hover:text-white"
             >
-              Email: lsps.jsg@gmail.com
+              Email: support@littlestarpublicschool.com
             </a>
           </div>
         </div>
