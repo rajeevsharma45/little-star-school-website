@@ -126,7 +126,7 @@ export default function HomePage() {
               </span>
 
               <h1 className="mt-7 text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#493a35] leading-[1.12] tracking-tight">
-                Every Child Has
+                AAA
                 <span className="block text-[#c24d4a]">
                   The Potential to Shine.
                 </span>
