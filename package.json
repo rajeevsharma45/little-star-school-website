@@ -1,9 +1,13 @@
+
 {
   "private": true,
   "scripts": {
-    "dev": "next",
+    "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "predev": "node scripts/generate-media.js",
+    "prebuild": "node scripts/generate-media.js",
+    "media:generate": "node scripts/generate-media.js"
   },
   "dependencies": {
     "next": "^16.3.3",
