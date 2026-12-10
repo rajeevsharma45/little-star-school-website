@@ -83,12 +83,43 @@ export default function Footer() {
           <h3 className="mb-4 font-semibold">Contact Us</h3>
 
           <div className="space-y-4 text-sm leading-6 text-white/70">
-            <p>
-              Main Branch, Power House Road,
-              Sarbahal, Jharsuguda,
-              Odisha – 768201, India
-            </p>
+{/* Main Branch */}
+    <div>
+      <p className="mb-2 text-xs font-bold uppercase tracking-wider text-[#E8C9A8]">
+        Main Branch
+      </p>
 
+      <p>
+        Little Star Public School
+      </p>
+
+      <p className="mt-1">
+        Power House Road, Sarbahal,
+        Jharsuguda, Odisha – 768201, India.
+      </p>
+    </div>
+
+    {/* Divider */}
+    <div className="border-t border-white/15" />
+
+    {/* Kindergarten Branch */}
+    <div>
+      <p className="mb-2 text-xs font-bold uppercase tracking-wider text-[#E8C9A8]">
+        Kindergarten Branch
+      </p>
+
+      <p>
+        Little Star Kindergarten
+      </p>
+
+      <p className="mt-1">
+        Railway Fatak, Hena Bagicha,
+        Sarbahal, Jharsuguda,
+        Odisha – 768201, India.
+      </p>
+    </div>
+<div>
+</div>
             <a
               href="tel:+918763220914"
               className="block transition hover:text-white"

@@ -6,6 +6,7 @@ import Footer from "../components/layout/Footer";
 import { useState, useEffect } from "react";
 import Image from "next/image";
 import EnquiryForm from "../components/home/EnquiryForm";
+import NoticeBoard from "../components/home/NoticeBoard";
 
 const slides = [
   {
@@ -249,6 +250,9 @@ export default function HomePage() {
             ))}
           </div>
         </section>
+
+         {/* School Notice Board */}
+         <NoticeBoard />
 
         {/* INTRODUCTION */}
         <section className="max-w-7xl mx-auto px-5 py-20 grid md:grid-cols-2 gap-12 items-center">

@@ -1,4 +1,3 @@
-
 {
   "private": true,
   "scripts": {
@@ -10,9 +9,14 @@
     "media:generate": "node scripts/generate-media.js"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
     "next": "^16.3.3",
+    "pdf-lib": "^1.17.1",
     "react": "^18.2.0",
-    "react-dom": "^18.2.0"
+    "react-dom": "^18.2.0",
+    "resend": "^6.43.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.3",

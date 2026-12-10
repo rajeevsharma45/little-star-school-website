@@ -127,17 +127,19 @@ export default function Header() {
               />
             </div>
 
-            <div>
-              <h1 className="text-lg font-extrabold tracking-tight text-[#493a35]">
-                LITTLE STAR
-              </h1>
-              <p className="text-[10px] tracking-[2px] text-[#c24d4a] font-semibold">
-                PUBLIC SCHOOL
-              </p>
-              <p className="text-[10px] text-gray-500">
-                Nursery to Class X
-              </p>
-            </div>
+            <div className="space-y-0.5 leading-none">
+  <h1 className="text-lg font-extrabold tracking-tight text-[#493a35] leading-none">
+    LITTLE STAR
+  </h1>
+
+  <p className="text-[10px] tracking-[2px] text-[#c24d4a] font-semibold leading-none">
+    PUBLIC SCHOOL
+  </p>
+
+  <p className="text-[10px] text-gray-500 leading-none">
+    Nursery to Class X
+  </p>
+</div>
           </Link>
 
           {/* Desktop Navigation */}
