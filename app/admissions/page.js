@@ -96,7 +96,7 @@ export default function AdmissionsPage() {
 
           <div className="relative h-[320px] md:h-[430px] rounded-3xl overflow-hidden">
             <Image
-              src="/images/admissions-hero.jpg"
+              src="/images/admissions-hero.png"
               alt="Students at Little Star Public School"
               fill
               priority
@@ -204,7 +204,7 @@ export default function AdmissionsPage() {
 
           <div className="relative min-h-[350px] rounded-3xl overflow-hidden">
             <Image
-              src="/images/admission-documents.jpg"
+              src="/images/admission-documents.png"
               alt="School admission documentation"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"
@@ -245,7 +245,7 @@ export default function AdmissionsPage() {
 
           <div className="relative min-h-[320px]">
             <Image
-              src="/images/school-visit.jpg"
+              src="/images/school-visit.png"
               alt="Little Star Public School campus"
               fill
               sizes="(max-width: 768px) 100vw, 50vw"

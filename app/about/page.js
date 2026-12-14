@@ -222,6 +222,17 @@ export default function AboutPage() {
               <div className="relative flex flex-col justify-between overflow-hidden bg-[#7A3032] p-8 text-white sm:p-10">
                 <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full border-[35px] border-white/5" />
 
+                {/* Director Photograph */}
+  <div className="relative mx-auto mb-8 w-full max-w-[230px] overflow-hidden rounded-2xl border-4 border-white/20 shadow-xl">
+    <Image
+      src="/images/gurfan-khan.png"
+      alt="Mr. Gurfan Khan, Director of Little Star Public School"
+      width={900}
+      height={1100}
+      className="h-auto w-full object-cover"
+    />
+  </div>
+
                 <div className="relative">
                   <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#E8DDC9]">
                     A message from
@@ -312,6 +323,112 @@ export default function AboutPage() {
 
           {/* Principal's Message */}
           <div className="mt-10 overflow-hidden rounded-[2rem] border border-[#E8DDC9] bg-white shadow-sm">
+
+
+{/* Principal Cum Secretary's Message */}
+<div className="mt-10 overflow-hidden rounded-[2rem] border border-[#E8DDC9] bg-white shadow-sm">
+  <div className="grid lg:grid-cols-[0.38fr_1fr]">
+
+    {/* Secretary Sidebar */}
+    <div className="relative flex flex-col justify-between overflow-hidden bg-[#493A35] p-8 text-white sm:p-10">
+      <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full border-[35px] border-white/5" />
+
+      {/* Principal Cum Secretary Photograph */}
+  <div className="relative mx-auto mb-8 w-full max-w-[230px] overflow-hidden rounded-2xl border-4 border-white/20 shadow-xl">
+    <Image
+      src="/images/Sabina-Khan.png"
+      alt="Mr. Gurfan Khan, Director of Little Star Public School"
+      width={900}
+      height={1100}
+      className="h-auto w-full object-cover"
+    />
+  </div>
+
+      <div className="relative">
+        <span className="text-xs font-bold uppercase tracking-[0.2em] text-[#E8DDC9]">
+          A message from
+        </span>
+
+        <h3 className="mt-5 text-3xl font-extrabold leading-tight">
+          The Principal
+          <span className="block text-[#E8DDC9]">Cum Secretary</span>
+        </h3>
+
+        <div className="mt-6 h-1 w-16 rounded-full bg-[#E8DDC9]" />
+      </div>
+
+      <div className="relative mt-14">
+        <p className="text-2xl font-bold">
+          Mrs. Sabina Khan
+        </p>
+        <p className="mt-2 text-sm text-white/70">
+          Principal Cum Secretary
+        </p>
+        <p className="mt-1 text-xs text-[#E8DDC9]">
+          Little Star Public School, Jharsuguda
+        </p>
+      </div>
+    </div>
+
+    {/* Secretary Message Content */}
+    <div className="p-7 sm:p-10 lg:p-12">
+      <span className="text-5xl font-serif leading-none text-[#C24D4A]">
+        “
+      </span>
+
+      <h4 className="mt-3 text-xl font-extrabold text-[#493A35] sm:text-2xl">
+        Education with Purpose, Values and Care
+      </h4>
+
+      <div className="mt-5 space-y-5 text-[15px] leading-8 text-[#75665C]">
+        <p>
+          Education is one of the most meaningful investments
+          we can make in a child's future. At Little Star Public
+          School, we believe every child deserves an environment
+          where learning is encouraged, individuality is respected
+          and potential is given the opportunity to flourish.
+        </p>
+
+        <p>
+          Our aim is to provide an educational experience that
+          goes beyond academic achievement. We strive to nurture
+          confidence, discipline, kindness, responsibility and
+          respect for others, helping students develop into
+          thoughtful and capable individuals.
+        </p>
+
+        <p>
+          We recognise that a child's growth is a shared
+          responsibility. The partnership between parents,
+          teachers and the school plays an important role in
+          creating a supportive and inspiring learning environment.
+        </p>
+
+        <p>
+          As we continue our journey, we remain committed to
+          strengthening our educational practices, encouraging
+          meaningful experiences and providing opportunities
+          for every student to learn, discover and grow.
+        </p>
+
+        <p>
+          Together, let us guide our children towards a future
+          filled with knowledge, confidence and purpose.
+        </p>
+      </div>
+
+      <div className="mt-9 border-t border-[#E8DDC9] pt-6">
+        <p className="text-sm font-extrabold text-[#493A35]">
+          Mrs. Sabina Khan
+        </p>
+        <p className="mt-1 text-xs text-[#75665C]">
+          Principal Cum Secretary, Little Star Public School
+        </p>
+      </div>
+    </div>
+  </div>
+</div>
+
 
             <div className="p-7 sm:p-10 lg:p-12">
 
@@ -426,6 +543,7 @@ export default function AboutPage() {
 
 
       {/* EDUCATIONAL PHILOSOPHY */}
+      
       <section className="bg-white py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-2">
 
@@ -434,7 +552,7 @@ export default function AboutPage() {
 
             <div className="relative overflow-hidden rounded-[2rem] bg-[#E8DDC9]">
               <Image
-                src="/images/school-community.jpg"
+                src="/images/school-community.png"
                 alt="Students learning and participating in school activities"
                 width={1000}
                 height={750}
