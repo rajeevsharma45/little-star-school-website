@@ -272,15 +272,19 @@ export default function AdmissionForm() {
       // 3. Prepare application data.
       const application = {};
 
-      for (const [key, value] of formData.entries()) {
+            for (const [key, value] of formData.entries()) {
         if (value instanceof File) continue;
 
-        if (key === "privacy_consent") {
+        if (key === "privacy_consent" || key === "whatsapp_consent") {
           application[key] = value === "true";
         } else {
           application[key] = value;
         }
       }
+
+      // Unchecked checkboxes are not included in FormData.
+      application.whatsapp_consent =
+        formData.get("whatsapp_consent") === "true";
 
       setProgress("Submitting your application...");
 
@@ -638,6 +642,24 @@ export default function AdmissionForm() {
                 <span className="text-[#C24D4A]"> *</span>
               </span>
             </label>
+
+            {/* New optional WhatsApp consent */}
+            <label className="mt-4 flex cursor-pointer items-start gap-3 text-sm leading-6 text-[#493A35]">
+              <input
+                type="checkbox"
+                name="whatsapp_consent"
+                value="true"
+                className="mt-1 h-4 w-4 shrink-0 accent-[#C24D4A]"
+              />
+
+              <span>
+                I agree to receive admission application updates and
+                confirmation messages from Little Star Public School through
+                WhatsApp on the number provided above. This consent is
+                optional and can be withdrawn at any time.
+              </span>
+            </label>
+            
           </Section>
 
           <div className="rounded-2xl border border-[#E8DDC9] bg-white p-5 sm:p-7">

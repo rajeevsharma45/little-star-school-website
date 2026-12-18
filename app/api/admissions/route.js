@@ -149,6 +149,7 @@ export async function POST(request) {
       residential_address: clean(body.residential_address),
 
       privacy_consent: body.privacy_consent === true,
+      whatsapp_consent: body.whatsapp_consent === true,
 
       student_aadhaar: clean(body.student_aadhaar),
       father_aadhaar: clean(body.father_aadhaar),
@@ -221,6 +222,7 @@ export async function POST(request) {
       email: application.email,
       whatsapp_number: application.whatsapp_number,
       residential_address: application.residential_address,
+      whatsapp_consent: application.whatsapp_consent,
 
       student_aadhaar_encrypted: application.student_aadhaar
         ? encryptAadhaar(application.student_aadhaar)
@@ -278,11 +280,12 @@ export async function POST(request) {
     };
 
     try {
-      emailNotification = await processAdmissionEmail({
+            emailNotification = await processAdmissionEmail({
         supabase,
         applicationId: result.application_id,
         applicationNo: result.application_no,
         application,
+        documents,
       });
     } catch (notificationError) {
       console.error(
